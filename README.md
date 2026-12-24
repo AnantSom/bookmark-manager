@@ -30,7 +30,7 @@ The application and database are configured using a single `.env` file.
 1.  Clone the repository:
     ```bash
     git clone https://github.com/AnantSom/bookmark-manager.git
-    cd website-manager
+    cd bookmark-manager
     ```
 
 2.  Create a file named `.env` in the root of the project directory.
